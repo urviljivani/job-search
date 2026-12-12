@@ -1,0 +1,10 @@
+# Personal data stays out of the repository
+settings.local.yaml
+portfolio-bank.md
+*.pdf
+*.docx
+
+# Python
+__pycache__/
+*.pyc
+.venv/

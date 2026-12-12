@@ -1,0 +1,21 @@
+# Settings for the LinkedIn job agent.
+# Copy these values into the Settings block of your copy of skills/linkedin-job-agent/SKILL.md.
+# If your fork is public, don't commit your filled-in values.
+
+name: "Jane Doe"                        # as on the resume
+tracker: "https://claude.ai/artifact/<id>"        # Claude Sheets or Google Sheets
+fact_bank: "https://claude.ai/artifact/<id>"      # your verified facts (see templates/fact-bank.example.md)
+learnings_doc: "https://claude.ai/artifact/<id>"  # private; see templates/learnings.example.md
+repo: "<owner>/linkedin-job-agent"      # optional; where generic improvements are proposed as PRs
+
+browser: built-in       # built-in = Claude desktop app browser; chrome = Claude in Chrome
+home_country: India
+locations: "India and abroad (roles abroad get a sponsorship check)"
+target_roles: ""        # empty = whatever LinkedIn recommends
+current_employer: ""    # its roles are listed as Not a fit, not tailored
+
+sources: [recommendations, inbox, email]   # email is used only if an email connector is present
+max_roles_per_run: 10   # new roles evaluated per run, all sources together
+min_match_to_tailor: 40 # untailored keyword match (%) below which a role isn't tailored
+inbox_open_threads: likely   # likely: open only threads that look like opportunities (they get marked read); never: previews only
+email_lookback_days: 30      # first run; later runs look back to the newest Found date
