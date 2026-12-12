@@ -49,7 +49,9 @@ LinkedIn's User Agreement prohibits bots and automated activity on its site, and
 ## Repository layout
 
 ```
-skills/linkedin-job-agent/SKILL.md   the agent (self-contained)
+skills/README.md                     all nine skills and their status
+skills/linkedin-job-agent/SKILL.md   the working agent (self-contained)
+skills/<name>/SKILL.md               drafts of the planned skills
 tools/ats_score.py                   ATS score from a coverage table (no dependencies)
 tests/                               unit tests: python -m unittest discover -s tests
 config/settings.example.yaml         every setting, explained
