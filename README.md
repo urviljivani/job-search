@@ -55,13 +55,13 @@ tests/                               unit tests: python -m unittest discover -s 
 config/settings.example.yaml         every setting, explained
 templates/                           fact bank and learnings doc templates
 docs/inspiration.md                  open-source projects this drew ideas from
-docs/roadmap.md                      the planned system of skills and its phases
+docs/roadmap.md                      the skills plan: nine skills, shared data, six phases
 LEARNINGS.md                         generic learnings from real sessions
 ```
 
 ## Roadmap
 
-This skill is the first of a planned system: a JD analyst, domain packs, a dedicated resume reviewer and a shortlist ranker working in tandem. See [docs/roadmap.md](docs/roadmap.md).
+This skill is the first of a planned system of nine: an experience profile (build, update, domain enrichment), a JD analyst, domain packs, a dedicated resume reviewer and a shortlist ranker working in tandem to produce a short list of final candidates you approve. See the full skills plan in [docs/roadmap.md](docs/roadmap.md).
 
 ## Credits
 
