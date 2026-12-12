@@ -6,7 +6,7 @@ name: "Jane Doe"                        # as on the resume
 tracker: "https://claude.ai/artifact/<id>"        # Claude Sheets or Google Sheets
 fact_bank: "https://claude.ai/artifact/<id>"      # your verified facts (see templates/fact-bank.example.md)
 learnings_doc: "https://claude.ai/artifact/<id>"  # private; see templates/learnings.example.md
-repo: "<owner>/linkedin-job-agent"      # optional; where generic improvements are proposed as PRs
+repo: "<owner>/job-search"              # optional; where generic improvements are proposed as PRs
 
 browser: built-in       # built-in = Claude desktop app browser; chrome = Claude in Chrome
 home_country: India

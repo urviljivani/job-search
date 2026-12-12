@@ -1,6 +1,6 @@
-# LinkedIn job agent
+# job-search
 
-A Claude skill that finds roles that fit you, tailors a resume for each from facts you've verified, scores it, and waits for your approval. It applies only when you say yes, in chat, for the specific applications you named.
+Claude skills for a human-in-the-loop job search. The first, `linkedin-job-agent`, finds roles that fit you, tailors a resume for each from facts you've verified, scores it, and waits for your approval. It applies only when you say yes, in chat, for the specific applications you named.
 
 It is not a bot server or an auto-applier. It reads LinkedIn at human pace, never clicks Apply on its own, and never invents experience.
 
